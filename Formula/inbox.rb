@@ -8,6 +8,14 @@ class Inbox < Formula
   version "0.1.0"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "dcc8a7e9b5af188939f2f5a18bac0f2baa2426ea7da7104421216530d9ab2f7b"
+    sha256 cellar: :any_skip_relocation, monterey:       "fbf53e10a38540b93eb90aef0f3762d81a50b22b5a626e9c67d21d2bec26d598"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "0978cb3099860d2c91f75f94b04403815213c4720cfa7079fc248a226dbfb3fd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "09b84aa11532f05ccc15c5309e12a6214c690bafadd990f85949470c6636b0bf"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-darwin-arm64", using: :nounzip
