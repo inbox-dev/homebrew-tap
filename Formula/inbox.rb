@@ -10,31 +10,31 @@ class Inbox < Formula
 
   bottle do
     root_url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "dcc8a7e9b5af188939f2f5a18bac0f2baa2426ea7da7104421216530d9ab2f7b"
-    sha256 cellar: :any_skip_relocation, monterey:       "fbf53e10a38540b93eb90aef0f3762d81a50b22b5a626e9c67d21d2bec26d598"
-    sha256 cellar: :any_skip_relocation, arm64_linux:    "0978cb3099860d2c91f75f94b04403815213c4720cfa7079fc248a226dbfb3fd"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "09b84aa11532f05ccc15c5309e12a6214c690bafadd990f85949470c6636b0bf"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "f0d896b8c90d007c2d338763ca8c9cec76191ec8cfae6f15d8a8e4ba966436e4"
+    sha256 cellar: :any_skip_relocation, monterey:       "39cba1e82556923de1dd00f406827f18ef699a6142ea9f364d9e58d44ddc7c53"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "74613a588da17b81ef78b35a2acd4e69eb44d3c41d90936771d09a6f8de9f312"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "ec44cf78a9d92c171457ffba0b0d2c514f01ca286315be68f149fd057714742b"
   end
 
   on_macos do
     on_arm do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-darwin-arm64", using: :nounzip
-      sha256 "07e9585ae9a5ac87f5bedc4d0445c3a73d33ed264e1f649ef57badeb15c3fb99"
+      sha256 "a954e6354b51f998967231028503bd1fcdbd3dea59f35dd8f50a6d0e75e6d312"
     end
     on_intel do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-darwin-amd64", using: :nounzip
-      sha256 "0c197a9bbcf661f9a3b07fe25bd23567692311301fbf20d92a7841d20b151180"
+      sha256 "d02a6d5d203ee5d38f0e9c8b2c8f17842e9990e6d0bdc23d8b25e8ce023befd0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-linux-arm64", using: :nounzip
-      sha256 "a4c7ff2da371a52dac0dd796e62f79dc3e1c2c76cc5ee4fb327befc4d5d558f9"
+      sha256 "d3325e55a5dbc2e2d7221383f72f7ac36a0c3f1c59a790170ae9065ab40b3b4f"
     end
     on_intel do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-linux-amd64", using: :nounzip
-      sha256 "dfbfb2ae15a0b405567d306d3f46d47fe9fb533819484072747ed77a90eb2e56"
+      sha256 "d8f3481d154d2b66f42d4188962af0a9330aa92bc1d1133157aacc0c897a7125"
     end
   end
 
@@ -51,6 +51,7 @@ class Inbox < Formula
     <<~EOS
       Run `inbox init` to detect your installed harness (codex / agy / grok / pi)
       and create your workspace (default: ~/inbox).
+      Optional (macOS desktop notifications): brew install terminal-notifier
     EOS
   end
 
