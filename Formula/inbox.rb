@@ -10,31 +10,31 @@ class Inbox < Formula
 
   bottle do
     root_url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "f0d896b8c90d007c2d338763ca8c9cec76191ec8cfae6f15d8a8e4ba966436e4"
-    sha256 cellar: :any_skip_relocation, monterey:       "39cba1e82556923de1dd00f406827f18ef699a6142ea9f364d9e58d44ddc7c53"
-    sha256 cellar: :any_skip_relocation, arm64_linux:    "74613a588da17b81ef78b35a2acd4e69eb44d3c41d90936771d09a6f8de9f312"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "ec44cf78a9d92c171457ffba0b0d2c514f01ca286315be68f149fd057714742b"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "4c63f649911445078c8c809de754dfefcbc01deb29a4b3304bcd84fcb30a8a78"
+    sha256 cellar: :any_skip_relocation, monterey:       "9cbb3d7b122caccfda133c26fed8d6fdc585e8495b693fa9b050f1c37627b592"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "b7afc8d76bc55f4696171a9e67f3e6fcdb15d4c4e0967b544884daf89f48cd2f"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "3f0a6227e0d1057c426e8462051e14eb8d32a403b1ac0657e1cb377445e75a86"
   end
 
   on_macos do
     on_arm do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-darwin-arm64", using: :nounzip
-      sha256 "a954e6354b51f998967231028503bd1fcdbd3dea59f35dd8f50a6d0e75e6d312"
+      sha256 "81820d7c7cf291eade41ed931d89d410c313063db65634244accf20fdd3a0016"
     end
     on_intel do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-darwin-amd64", using: :nounzip
-      sha256 "d02a6d5d203ee5d38f0e9c8b2c8f17842e9990e6d0bdc23d8b25e8ce023befd0"
+      sha256 "b948d1ae69ee1da51708bd8e7ebf6a003d8c4b41e36818a30feb3c83f8f12838"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-linux-arm64", using: :nounzip
-      sha256 "d3325e55a5dbc2e2d7221383f72f7ac36a0c3f1c59a790170ae9065ab40b3b4f"
+      sha256 "490309a6c7d22d11bf774a1c38b48398b975c5b0d85c75593b81486f870d3d3d"
     end
     on_intel do
       url "https://github.com/inbox-dev/inbox/releases/download/v0.1.0/inbox-linux-amd64", using: :nounzip
-      sha256 "d8f3481d154d2b66f42d4188962af0a9330aa92bc1d1133157aacc0c897a7125"
+      sha256 "45eb81b1bad2b5c9448549ddfc463c4d03f8a6d3986dce50d06e51bbb95d265a"
     end
   end
 
