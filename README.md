@@ -9,6 +9,7 @@ Official Homebrew tap for [Inbox](https://github.com/inbox-dev/inbox) — Maildi
 ```sh
 brew install inbox-dev/tap/inbox
 inbox init
+inbox config set unattended true
 inbox run
 ```
 
